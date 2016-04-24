@@ -1,0 +1,3 @@
+Este a wiki do exercício da Calculadora. Foi implementada uma calculadora simples, que manipula inteiros, e que manipula a exceção da Divisão por Zero, que é proibida.
+Foram usados recursos de Java, como eventos, exceções, funções, elementos gráficos, botões, etc.
+Um vídeo de uma demonstração do programa aqui apresentado foi disponibilizado em https://www.youtube.com/watch?v=HLxhuwrFqk0&feature=youtu.be
